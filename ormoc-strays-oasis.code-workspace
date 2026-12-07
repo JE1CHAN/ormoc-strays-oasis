@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"name": "ormoc-strays-oasis",
+			"path": "."
+		},
+		{
+			"name": "css",
+			"path": "../../../../Downloads/ormoc-strays-oasis-code/repo/css"
+		},
+		{
+			"name": "js",
+			"path": "../../../../Downloads/ormoc-strays-oasis-code/repo/js"
+		}
+	],
+	"settings": {}
+}
